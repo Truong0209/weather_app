@@ -1,0 +1,13 @@
+name: weather_app
+description: A new Flutter project.
+
+environment:
+  sdk: '^3.11.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.6
+
+flutter:
+  uses-material-design: true
